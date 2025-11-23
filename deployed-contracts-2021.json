@@ -1,0 +1,10 @@
+{
+  "network": "saigon",
+  "chainId": "2021",
+  "verifier": "0xB3e26C99B1e1434762aa8bE5486D6da431f723af",
+  "oracle": "0xA07F23412316eA8043Af97943b282A48e48EDc54",
+  "imageId": "0x5b148cb7571a0b7891418968659ed5c40e67c6635472fa4a22aa5978fceafee3",
+  "deployer": "0x6CC1c2EC5f6e1191550D1F2A8EC3C38109d8aa42",
+  "timestamp": "2025-11-23T00:45:22.458Z",
+  "blockNumber": 43369479
+}

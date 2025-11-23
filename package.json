@@ -1,0 +1,26 @@
+{
+  "name": "reputation-oracle-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Ronin Reputation Oracle",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy.ts --network saigon",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network ronin",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "check-balance": "hardhat run scripts/check-balance.ts --network saigon"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.19.25",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.27.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
